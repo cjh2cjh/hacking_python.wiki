@@ -1,24 +1,28 @@
 ## all(default object)
-depends on
-[build_all](#build_all)
+prerequisites
+* [build_all](#build_all)
 
 ## build_all
-depends on 
+prerequisites 
 * [python](#python)
 * oldsharedmods
 * sharedmods
 
 ## python
-depends on 
+prerequisites 
 * [Modules/python.o](#Modulespythono)
+* [$(LDLIBRARY)](#LDLIBRARY)
 
 ## Modules/python.o
-depends on
+prerequisites
 * $(srcdir)/Modules/python.c
 * [$(PYTHON_HEADERS)](#PYTHON_HEADERS)
 
+recipe
+* $(MAINCC) -c $(PY_CFLAGS) -o $@ $(srcdir)/Modules/python.c
+
 ## $(PYTHON_HEADERS)
-* Include/Python-ast.h
+* [Include/Python-ast.h](#AST_H)
 * Include/Python.h
 * Include/abstract.h
 * Include/asdl.h
@@ -102,3 +106,27 @@ depends on
 * Parser/parser.h
 * Parser/tokenizer.h
 
+## $(AST_H)
+* [$(AST_H_DIR)](#AST_H_DIR)/Python-ast.h
+
+prerequisites
+* [$(AST_ASDL)](#AST_ASDL)
+* [$(ASDLGEN_FILES)](#ASDLGEN_FILES)
+
+recipe
+* [$(ASDLGEN)](#ASDLGEN) -h [$(AST_H_DIR)](#AST_H_DIR) [$(AST_ASDL)](#AST_ASDL)
+
+## $(AST_H_DIR)
+* $(srcdir)/Include
+
+## $(ASDLGEN)
+* $(srcdir)/Parser/asdl_c.py
+
+## $(AST_ASDL)
+* $(srcdir)/Parser/Python.asdl
+
+## $(ASDLGEN_FILES)
+* $(srcdir)/Parser/asdl.py
+* $(srcdir)/Parser/asdl_c.py
+
+## $(LDLIBRARY)

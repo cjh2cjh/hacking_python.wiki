@@ -138,6 +138,30 @@ prerequisites
 * [$(LIBRARY_OBJS)](#LIBRARY_OBJS)
 
 recipe
-* $(LDSHARED) $(LDFLAGS) -o $@ $(LIBRARY_OBJS) $(MODLIBS) $(SHLIBS) $(LIBC) $(LIBM) $(LDLAST)
+* [$(LDSHARED)](#LDSHARED) $(LDFLAGS) -o $@ $(LIBRARY_OBJS) $(MODLIBS) $(SHLIBS) $(LIBC) $(LIBM) $(LDLAST)
 
 ## $(LIBRARY_OBJS) 
+* [Modules/getbuildinfo.o](#modulesgetbuildinfoo)
+* $(PARSER_OBJS)
+* $(OBJECT_OBJS)
+* $(PYTHON_OBJS)
+* $(MODULE_OBJS)
+* $(SIGNAL_OBJS)
+* $(MODOBJS)
+
+## $(LDSHARED)
+* $(CC) -shared
+
+## Modules/getbuildinfo.o
+prerequisites
+* $(PARSER_OBJS)
+* $(OBJECT_OBJS)
+* $(PYTHON_OBJS)
+* $(MODULE_OBJS)
+* $(SIGNAL_OBJS)
+* $(MODOBJS)
+* $(srcdir)/Modules/getbuildinfo.c
+
+recipe
+* $(CC) -c $(PY_CFLAGS) -DSVNVERSION="\\"`LC_ALL=C $(SVNVERSION)`\\"" -o $@ $(srcdir)/Modules/getbuildinfo.c
+

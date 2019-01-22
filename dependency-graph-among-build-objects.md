@@ -1,16 +1,16 @@
 ## all(default object)
 depends on
-[[build_all|build_all]]
+[build_all](#build_all)
 
 ## build_all
 depends on 
-* [[python|python]] 
+* [python](#python)
 * oldsharedmods
 * sharedmods
 
 ## python
 depends on 
-* Modules/python.o
+* [Modules/python.o](#Modules/python.o)
 
 ## Modules/python.o
 depends on

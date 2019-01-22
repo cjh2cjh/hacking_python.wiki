@@ -132,3 +132,12 @@ recipe
 * $(srcdir)/Parser/asdl_c.py
 
 ## $(LDLIBRARY)
+* libpython$(VERSION).so
+
+prerequisites
+* [$(LIBRARY_OBJS)](#LIBRARY_OBJS)
+
+recipe
+* $(LDSHARED) $(LDFLAGS) -o $@ $(LIBRARY_OBJS) $(MODLIBS) $(SHLIBS) $(LIBC) $(LIBM) $(LDLAST)
+
+## $(LIBRARY_OBJS) 

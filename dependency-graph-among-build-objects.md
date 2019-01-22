@@ -10,12 +10,12 @@ depends on
 
 ## python
 depends on 
-* [Modules/python.o](#Modules/python.o)
+* [Modules/python.o](#Modulespythono)
 
 ## Modules/python.o
 depends on
 * $(srcdir)/Modules/python.c
-* $(PYTHON_HEADERS)
+* [$(PYTHON_HEADERS)](#PYTHON_HEADERS)
 
 ## $(PYTHON_HEADERS)
 * Include/Python-ast.h
@@ -96,7 +96,7 @@ depends on
 * Include/warnings.h
 * Include/weakrefobject.h
 * pyconfig.h
-* $(PARSER_HEADERS)
+* [$(PARSER_HEADERS)](#PARSER_HEADERS)
 
 ## $(PARSER_HEADERS)
 * Parser/parser.h

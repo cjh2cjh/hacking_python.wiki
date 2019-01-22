@@ -1,9 +1,10 @@
 ## all(default object)
-build_all
+depends on
+[[build_all|build_all]]
 
 ## build_all
 depends on 
-* python 
+* [[python|python]] 
 * oldsharedmods
 * sharedmods
 

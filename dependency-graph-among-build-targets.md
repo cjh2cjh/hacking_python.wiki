@@ -364,3 +364,52 @@ prerequisites
 * $(srcdir)/Python/thread_wince.h
 
 [Back To TOP](#table-of-main-targets)
+
+## $(MODULE_OBJS)
+* Modules/config.o
+* [Modules/getpath.o](#Modulesgetpatho)
+* Modules/main.o
+* Modules/gcmodule.o
+
+[Back To TOP](#table-of-main-targets)
+
+## Modules/getpath.o
+prerequisites
+* $(srcdir)/Modules/getpath.c
+* Makefile
+
+recipe
+* $(CC) -c $(PY_CFLAGS) -DPYTHONPATH='"$(PYTHONPATH)"' -DPREFIX='"$(prefix)"' -DEXEC_PREFIX='"$(exec_prefix)"' -DVERSION='"$(VERSION)"' -DVPATH='"$(VPATH)"' -o $@ $(srcdir)/Modules/getpath.c
+
+[Back To TOP](#table-of-main-targets)
+
+## $(SIGNAL_OBJS)
+* nothing
+
+[Back To TOP](#table-of-main-targets)
+
+## $(MODOBJS)
+* [Modules/threadmodule.o](#Modulesthreadmoduleo)
+* Modules/signalmodule.o
+* Modules/posixmodule.o
+* Modules/errnomodule.o
+* Modules/pwdmodule.o
+* Modules/_sre.o
+* Modules/_codecsmodule.o
+* Modules/zipimport.o
+* Modules/symtablemodule.o
+* Modules/xxsubtype.o
+
+prerequisites
+* [$(PYTHON_HEADERS)](#PYTHON_HEADERS)
+
+[Back To TOP](#table-of-main-targets)
+
+## Modules/threadmodule.o
+prerequisites
+* $(srcdir)/Modules/threadmodule.c
+
+recipe
+* $(CC) $(PY_CFLAGS)  -c $(srcdir)/Modules/threadmodule.c -o Modules/threadmodule.o
+
+[Back To TOP](#table-of-main-targets)

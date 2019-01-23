@@ -283,3 +283,50 @@ recipe
 * Objects/unicodectype.o
 
 [Back To TOP](#table-of-main-targets)
+
+## $(PYTHON_OBJS)
+* Python/_warnings.o
+* Python/Python-ast.o
+* Python/asdl.o
+* Python/ast.o
+* Python/bltinmodule.o
+* Python/ceval.o
+* Python/compile.o
+* Python/codecs.o
+* Python/errors.o
+* Python/frozen.o
+* Python/frozenmain.o
+* Python/getargs.o
+* Python/getcompiler.o
+* Python/getcopyright.o
+* Python/getmtime.o
+* Python/getplatform.o
+* Python/getversion.o
+* Python/graminit.o
+* Python/import.o
+* Python/importdl.o
+* Python/marshal.o
+* Python/modsupport.o
+* Python/mystrtoul.o
+* Python/mysnprintf.o
+* Python/peephole.o
+* Python/pyarena.o
+* Python/pyfpe.o
+* Python/pymath.o
+* Python/pystate.o
+* Python/pythonrun.o
+* Python/structmember.o
+* Python/symtable.o
+* Python/sysmodule.o
+* Python/traceback.o
+* Python/getopt.o
+* Python/pystrcmp.o
+* Python/pystrtod.o
+* Python/formatter_unicode.o
+* Python/formatter_string.o
+* Python/$(DYNLOADFILE)
+* $(LIBOBJS)
+* $(MACHDEP_OBJS)
+* $(THREADOBJ)
+
+[Back To TOP](#table-of-main-targets)

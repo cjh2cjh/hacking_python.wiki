@@ -390,9 +390,9 @@ recipe
 
 ## $(MODOBJS)
 * [Modules/threadmodule.o](#Modulesthreadmoduleo)
-* Modules/signalmodule.o
-* Modules/posixmodule.o
-* Modules/errnomodule.o
+* [Modules/signalmodule.o](#Modulessignalmoduleo)
+* [Modules/posixmodule.o](#Modulesposixmoduleo)
+* [Modules/errnomodule.o](#Moduleserrnomoduleo)
 * Modules/pwdmodule.o
 * Modules/_sre.o
 * Modules/_codecsmodule.o
@@ -411,5 +411,32 @@ prerequisites
 
 recipe
 * $(CC) $(PY_CFLAGS)  -c $(srcdir)/Modules/threadmodule.c -o Modules/threadmodule.o
+
+[Back To TOP](#table-of-main-targets)
+
+## Modules/signalmodule.o
+prerequisites
+* $(srcdir)/Modules/signalmodule.c
+
+recipe
+* $(CC) $(PY_CFLAGS)  -c $(srcdir)/Modules/signalmodule.c -o Modules/signalmodule.o
+
+[Back To TOP](#table-of-main-targets)
+
+## Modules/posixmodule.o
+prerequisites
+* $(srcdir)/Modules/posixmodule.c
+
+recipe
+* $(CC) $(PY_CFLAGS)  -c $(srcdir)/Modules/posixmodule.c -o Modules/posixmodule.o
+
+[Back To TOP](#table-of-main-targets)
+
+## Modules/errnomodule.o
+prerequisites
+* $(srcdir)/Modules/errnomodule.c
+
+recipe
+* $(CC) $(PY_CFLAGS)  -c $(srcdir)/Modules/errnomodule.c -o Modules/errnomodule.o
 
 [Back To TOP](#table-of-main-targets)

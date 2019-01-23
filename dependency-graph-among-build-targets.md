@@ -334,3 +334,33 @@ recipe
 ## $(DYNLOADFILE)
 * dynload_shlib.o
 
+[Back To TOP](#table-of-main-targets)
+
+## $(LIBOBJS)
+* nothing
+
+[Back To TOP](#table-of-main-targets)
+
+## $(MACHDEP_OBJS)
+* nothing
+
+[Back To TOP](#table-of-main-targets)
+
+## $(THREADOBJ)
+* Python/thread.o
+
+prerequisites
+* $(srcdir)/Python/thread_atheos.h
+* $(srcdir)/Python/thread_beos.h
+* $(srcdir)/Python/thread_cthread.h
+* $(srcdir)/Python/thread_foobar.h
+* $(srcdir)/Python/thread_lwp.h
+* $(srcdir)/Python/thread_nt.h
+* $(srcdir)/Python/thread_os2.h
+* $(srcdir)/Python/thread_pth.h
+* $(srcdir)/Python/thread_pthread.h
+* $(srcdir)/Python/thread_sgi.h
+* $(srcdir)/Python/thread_solaris.h
+* $(srcdir)/Python/thread_wince.h
+
+[Back To TOP](#table-of-main-targets)

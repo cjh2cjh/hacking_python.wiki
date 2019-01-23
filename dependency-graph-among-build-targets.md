@@ -324,9 +324,13 @@ recipe
 * Python/pystrtod.o
 * Python/formatter_unicode.o
 * Python/formatter_string.o
-* Python/$(DYNLOADFILE)
-* $(LIBOBJS)
-* $(MACHDEP_OBJS)
-* $(THREADOBJ)
+* Python/[$(DYNLOADFILE)](#DYNLOADFILE)
+* [$(LIBOBJS)](#LIBOBJS)
+* [$(MACHDEP_OBJS)](#MACHDEP_OBJS)
+* [$(THREADOBJ)](#THREADOBJ)
 
 [Back To TOP](#table-of-main-targets)
+
+## $(DYNLOADFILE)
+* dynload_shlib.o
+
